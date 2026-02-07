@@ -1,0 +1,32 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# Local data (recreated at runtime; HF Spaces uses /data)
+data/
+
+# Legacy standalone apps (not part of the unified app)
+gamebuddy/
+NPAT/
+math buddy/
+buddy/
+Strorybuddy/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
